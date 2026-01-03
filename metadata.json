@@ -1,0 +1,7 @@
+{
+  "name": "Poopoo - Keep Pooping, Keep Rich",
+  "description": "The ultimate social salary-tracking app featuring the Pupu Monster. Turn your toilet time into Pupu Coins!",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
